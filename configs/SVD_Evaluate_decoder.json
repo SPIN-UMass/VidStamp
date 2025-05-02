@@ -1,0 +1,25 @@
+{
+    "model_name": "stabilityai/stable-video-diffusion-img2vid",
+    "model_abbreviation" : "SVD",
+    "hf_cache_dir": "",
+    "seed": 0,
+    "input_folder": "??",
+    "output_folder": "evaluation_output",
+    "img_size": 512,
+    "num_frames": 16,
+    "num_bits": 48,
+    "msg_decoder_path": "msg_decoder/dec_48b_whit.torchscript.pt",
+
+    "checkpoint_path": "training_output/checkpoints/SVD_Second_stage_48_bit_1_k.pth",
+    "keys_file": "training_output/keys/SVD_keys_48_bits_16_frames_1_k.txt",
+    "length_key_segments": 1,
+
+    "temproal_tamper": false,
+    "temproal_tamper_threshold": 0.8,
+    "swap_pairs": true,
+    "drop_indices": false,
+    "insertions": false,
+    "num_swaps": 1, 
+    "num_drops": 0, 
+    "num_inserts": 0
+}
